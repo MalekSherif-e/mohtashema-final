@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohtashema — Admin</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<!-- LOGIN SCREEN -->
+<div class="login-screen" id="loginScreen">
+  <form class="login-box" id="loginForm">
+    <h1>Mohtashema Admin</h1>
+    <p class="login-sub">Enter your password to manage products.</p>
+    <input type="password" id="passwordInput" placeholder="Password" autocomplete="current-password">
+    <button type="submit">Log In</button>
+    <p class="login-error" id="loginError" hidden>Wrong password — try again.</p>
+  </form>
+</div>
+
+<!-- ADMIN PANEL -->
+<div class="admin-panel" id="adminPanel" hidden>
+  <header class="admin-header">
+    <h1>Mohtashema — Product Manager</h1>
+    <div class="admin-header-actions">
+      <a href="index.html" target="_blank">View site ↗</a>
+      <button id="logoutBtn">Log out</button>
+    </div>
+  </header>
+
+  <section class="admin-form-card">
+    <h2 id="formTitle">Add a Product</h2>
+    <form id="productForm">
+      <input type="hidden" id="editId">
+
+      <label>Product name
+        <input type="text" id="fName" required placeholder="e.g. Zahra Draped Abaya">
+      </label>
+
+      <label>Category
+        <input type="text" id="fCategory" required placeholder="e.g. Abayas">
+      </label>
+
+      <label>Price (EGP)
+        <input type="number" id="fPrice" required min="0" placeholder="e.g. 2450">
+      </label>
+
+      <div class="field-block full-width">
+        <p class="field-label">Colours <span class="hint">(tick every colour this piece comes in)</span></p>
+        <div class="color-grid" id="colorGrid"></div>
+      </div>
+
+      <label>Sizes <span class="hint">(comma-separated, e.g. XS,S,M,L,XL or "One Size")</span>
+        <input type="text" id="fSizes" required placeholder="XS, S, M, L, XL">
+      </label>
+
+      <label class="checkbox-row">
+        <input type="checkbox" id="fInStock" checked>
+        In stock
+      </label>
+
+      <div class="form-actions">
+        <button type="submit" id="submitBtn">Add Product</button>
+        <button type="button" id="cancelEditBtn" hidden>Cancel Edit</button>
+      </div>
+      <p class="form-error" id="formError" hidden></p>
+    </form>
+  </section>
+
+  <section class="admin-list-card">
+    <h2>Current Products</h2>
+    <div class="product-table" id="productTable"></div>
+  </section>
+</div>
+
+<script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohtashema Designs — Modest Luxury</title>
+<meta name="description" content="Mohtashema Designs — luxury modest fashion. Tailored abayas, kaftans and occasion wear.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22 font-family=%22serif%22 fill=%22%231C2118%22>M</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar" id="navbar">
+  <div class="nav-side nav-left">
+    <button class="nav-text-btn" id="contactToggle">+ Contact Us</button>
+  </div>
+
+  <a href="#top" class="nav-logo" aria-label="Mohtashema Designs — home">
+    <img src="mohtashema-logo.png" alt="Mohtashema Designs" class="logo-img"
+         onerror="this.replaceWith(Object.assign(document.createElement('span'),{textContent:'MOHTASHEMA'}))">
+  </a>
+
+  <div class="nav-side nav-right">
+    <button class="icon-btn" id="searchToggle" aria-label="Search products">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.2" y2="16.2"/></svg>
+    </button>
+    <button class="icon-btn" id="cartToggle" aria-label="Open bag">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M6 8h12l-1 12H7L6 8z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+    <button class="menu-btn" id="menuToggle" aria-label="Open menu">
+      <span class="menu-lines"><span></span><span></span></span>
+      <span class="menu-word">MENU</span>
+    </button>
+  </div>
+</header>
+
+<!-- Search bar -->
+<div class="search-bar" id="searchBar">
+  <input type="text" id="searchInput" placeholder="Search the collection…" autocomplete="off">
+  <button id="searchClose" aria-label="Close search">&times;</button>
+</div>
+
+<!-- Contact popover -->
+<div class="contact-pop" id="contactPop">
+  <a href="https://ig.me/m/mohtashema_designs" target="_blank" rel="noopener" class="contact-row">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/></svg>
+    <span>Message us — @mohtashema_designs</span>
+  </a>
+  <a href="https://www.facebook.com/share/1Y91Av7dY5/" target="_blank" rel="noopener" class="contact-row">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M15 8h2V4h-2a4 4 0 0 0-4 4v2H9v4h2v6h4v-6h2.3l.7-4H15V8z"/></svg>
+    <span>Facebook</span>
+  </a>
+</div>
+
+<!-- Mobile / dropdown menu -->
+<nav class="mega-menu" id="megaMenu">
+  <a href="#top" class="mega-link">Home</a>
+  <a href="#shop" class="mega-link">Collection</a>
+  <a href="#about" class="mega-link">Our Story</a>
+  <a href="#contact" class="mega-link">Contact</a>
+</nav>
+
+<div class="overlay" id="overlay"></div>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="hero-arch" aria-hidden="true"></div>
+    <p class="eyebrow">MOHTASHEMA DESIGNS</p>
+    <h1 class="hero-title">Grace Has<br>a Silhouette.</h1>
+    <p class="hero-sub">Modest silhouettes, cut with intention — for women who dress with quiet confidence.</p>
+    <div class="hero-cta-row">
+      <a href="#shop" class="btn btn-solid">View the Collection</a>
+      <a href="https://ig.me/m/mohtashema_designs" target="_blank" rel="noopener" class="btn btn-outline">Book a Fitting</a>
+    </div>
+  </section>
+
+  <!-- ================= CATEGORY STRIP ================= -->
+  <section class="categories">
+    <button class="cat-card" data-filter="Abayas">
+      <span class="cat-glyph"></span>
+      <span class="cat-name">Abayas</span>
+    </button>
+    <button class="cat-card" data-filter="Kaftans">
+      <span class="cat-glyph"></span>
+      <span class="cat-name">Kaftans</span>
+    </button>
+    <button class="cat-card" data-filter="Occasion">
+      <span class="cat-glyph"></span>
+      <span class="cat-name">Occasion Wear</span>
+    </button>
+    <button class="cat-card" data-filter="Accessories">
+      <span class="cat-glyph"></span>
+      <span class="cat-name">Accessories</span>
+    </button>
+  </section>
+
+  <!-- ================= SHOP ================= -->
+  <section class="shop" id="shop">
+    <div class="shop-head">
+      <p class="eyebrow">THE COLLECTION</p>
+      <h2 class="section-title">Made to Move With You</h2>
+    </div>
+
+    <div class="filter-row" id="filterRow">
+      <button class="filter-btn active" data-filter="All">All</button>
+      <button class="filter-btn" data-filter="Abayas">Abayas</button>
+      <button class="filter-btn" data-filter="Kaftans">Kaftans</button>
+      <button class="filter-btn" data-filter="Occasion">Occasion Wear</button>
+      <button class="filter-btn" data-filter="Accessories">Accessories</button>
+    </div>
+
+    <div class="product-grid" id="productGrid"></div>
+    <p class="no-results" id="noResults" hidden>No pieces match your search — try another word.</p>
+  </section>
+
+  <!-- ================= ABOUT / STORY ================= -->
+  <section class="about" id="about">
+    <div class="about-text">
+      <p class="eyebrow">OUR STORY</p>
+      <h2 class="section-title">Modesty, Tailored</h2>
+      <p>Mohtashema Designs is an Egyptian modest luxury fashion brand founded by Reham Adel, specializing in elegant, tailored clothing for women.</p>
+      <p>Their collections feature custom sizing, shipping across Egypt, and designs tailored for both formal wear and special occasions.</p>
+    </div>
+    <div class="about-visual" aria-hidden="true">
+      <div class="arch-frame"></div>
+    </div>
+  </section>
+
+  <!-- ================= SOCIAL STRIP ================= -->
+  <section class="social-strip">
+    <p class="eyebrow">FOLLOW ALONG</p>
+    <h3 class="section-title small">@mohtashema_designs</h3>
+    <div class="social-grid">
+      <div class="social-tile"></div>
+      <div class="social-tile"></div>
+      <div class="social-tile"></div>
+      <div class="social-tile"></div>
+    </div>
+    <a href="https://www.instagram.com/mohtashema_designs?igsh=cHM4Nm1nZXdsZDkx" target="_blank" rel="noopener" class="btn btn-outline">View on Instagram</a>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER / CONTACT ================= -->
+<footer class="footer" id="contact">
+  <div class="footer-top">
+    <p class="eyebrow">GET IN TOUCH</p>
+    <h2 class="section-title">Let's Talk Through Fit</h2>
+    <p class="footer-sub">Every order and question is handled directly — reach us on Instagram for the fastest reply.</p>
+    <a href="https://ig.me/m/mohtashema_designs" target="_blank" rel="noopener" class="btn btn-solid btn-wide">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" width="18" height="18"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/></svg>
+      Message us on Instagram
+    </a>
+  </div>
+
+  <div class="footer-cols">
+    <div class="footer-col">
+      <p class="footer-logo">MOHTASHEMA</p>
+      <p class="footer-tag">Modesty, tailored.</p>
+    </div>
+    <div class="footer-col">
+      <p class="footer-heading">Contact</p>
+      <a href="https://ig.me/m/mohtashema_designs" target="_blank" rel="noopener">Instagram DM</a>
+      <a href="https://www.facebook.com/share/1Y91Av7dY5/" target="_blank" rel="noopener">Facebook</a>
+    </div>
+    <div class="footer-col">
+      <p class="footer-heading">Follow</p>
+      <a href="https://www.instagram.com/mohtashema_designs?igsh=cHM4Nm1nZXdsZDkx" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.facebook.com/share/1Y91Av7dY5/" target="_blank" rel="noopener">Facebook</a>
+    </div>
+    <div class="footer-col">
+      <p class="footer-heading">Shop</p>
+      <a href="#shop">The Collection</a>
+      <a href="#about">Our Story</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>&copy; <span id="year"></span> Mohtashema Designs. All rights reserved by Malek Sherif Adel.</span>
+  </div>
+</footer>
+
+<!-- ================= CART DRAWER ================= -->
+<aside class="cart-drawer" id="cartDrawer" aria-label="Shopping bag">
+  <div class="cart-head">
+    <h3>Your Bag</h3>
+    <button id="cartClose" aria-label="Close bag">&times;</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <p class="cart-empty" id="cartEmpty">Your bag is empty.</p>
+  <div class="cart-foot">
+    <div class="cart-total-row">
+      <span>Subtotal</span>
+      <span id="cartTotal">EGP 0</span>
+    </div>
+    <button class="btn btn-solid btn-wide" id="checkoutBtn">Checkout via Instagram</button>
+    <p class="cart-note">Your order details are copied for you — you'll confirm size, delivery and payment directly with us on Instagram.</p>
+  </div>
+</aside>
+
+<!-- ================= PRODUCT MODAL ================= -->
+<div class="product-modal" id="productModal" aria-label="Product details">
+  <button class="modal-close" id="modalClose" aria-label="Close">&times;</button>
+  <div class="modal-body">
+    <div class="modal-photo" id="modalPhoto">
+      <span id="modalPhotoIcon"></span>
+    </div>
+
+    <div class="modal-info">
+      <p class="product-cat" id="modalCat"></p>
+      <h2 class="modal-name" id="modalName"></h2>
+      <p class="modal-price" id="modalPrice"></p>
+
+      <div class="modal-section">
+        <p class="modal-label">Colour — <span id="modalColorName"></span></p>
+        <div class="swatch-row" id="modalColors"></div>
+      </div>
+
+      <div class="modal-section">
+        <div class="modal-label-row">
+          <p class="modal-label">Size</p>
+          <button class="size-chart-link" id="sizeChartOpen">Size chart</button>
+        </div>
+        <div class="size-row" id="modalSizes"></div>
+        <p class="custom-size-note">Need a different fit? <a href="https://ig.me/m/mohtashema_designs" target="_blank" rel="noopener">Ask about custom sizing</a>.</p>
+      </div>
+
+      <div class="modal-section qty-section">
+        <p class="modal-label">Quantity</p>
+        <div class="qty-row" id="modalQty">
+          <button id="modalQtyMinus">−</button>
+          <span id="modalQtyValue">1</span>
+          <button id="modalQtyPlus">+</button>
+        </div>
+      </div>
+
+      <div class="modal-cta-row">
+        <button class="btn btn-outline btn-wide" id="modalAddBag">Add to Bag</button>
+        <button class="btn btn-solid btn-wide" id="modalBuyNow">Buy Now</button>
+      </div>
+      <p class="stock-note" id="modalStockNote" hidden>This piece is currently out of stock — message us on Instagram to ask about restocking.</p>
+
+      <div class="related-section">
+        <p class="modal-label">You May Also Like</p>
+        <div class="related-grid" id="relatedGrid"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Size chart popup -->
+<div class="size-chart-pop" id="sizeChartPop" aria-label="Size chart">
+  <div class="size-chart-head">
+    <h3>Size Chart</h3>
+    <button id="sizeChartClose" aria-label="Close size chart">&times;</button>
+  </div>
+  <table class="size-chart-table">
+    <thead>
+      <tr><th>Size</th><th>Bust (cm)</th><th>Waist (cm)</th><th>Hip (cm)</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>XS</td><td>82</td><td>64</td><td>90</td></tr>
+      <tr><td>S</td><td>86</td><td>68</td><td>94</td></tr>
+      <tr><td>M</td><td>90</td><td>72</td><td>98</td></tr>
+      <tr><td>L</td><td>96</td><td>78</td><td>104</td></tr>
+      <tr><td>XL</td><td>102</td><td>84</td><td>110</td></tr>
+    </tbody>
+  </table>
+  <p class="size-chart-note">Between sizes, or want a fully custom fit? <a href="https://ig.me/m/mohtashema_designs" target="_blank" rel="noopener">Message us on Instagram</a> with your measurements.</p>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
